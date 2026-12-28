@@ -1,0 +1,5 @@
+menu "HaLow speed test"
+    config BENCH_POP
+        string "ESP BLE Security 1 proof of possession"
+        default ""
+endmenu
